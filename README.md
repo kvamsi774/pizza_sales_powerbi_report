@@ -43,11 +43,15 @@ My final output is an interactive dashboard that provides insights into various 
 * Utilized **DAX** (Data Analysis Expressions) to create new columns and measures for advanced analysis, such as calculating percentages and conditional formatting.
 * Designed and built two interactive dashboards: a main **Home Dashboard** and a **Best/Worst Sellers Dashboard**, incorporating various charts and slicers to allow for dynamic exploration of the data.
 
+
+* 
+
 ---
 
 ### 📊 **Dashboard Screenshots**
 
 *A screenshot of the main dashboard and the best/worst sellers dashboard could go here.*
 
-
+![PizzaSalesBestWorst](https://github.com/user-attachments/assets/1ffdd9d9-518d-4fe5-9d06-f8de65609990)
+![PizzaSalesDashboard](https://github.com/user-attachments/assets/9a3ee27d-eb3c-4faf-a789-49b62ce64bcb)
 ---
